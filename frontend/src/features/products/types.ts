@@ -13,3 +13,15 @@ export interface ProductsResponse {
   limit: number
   count: number
 }
+
+export interface Brand {
+  id: number
+  name: string
+  description: string
+}
+
+export interface BrandResponse {
+  page: number
+  limit: number
+  count: number
+}

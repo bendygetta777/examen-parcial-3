@@ -3,6 +3,7 @@ import {ProductRoutes} from "./products.routes.ts";
 import {UserRoutes} from "./user.routes.ts";
 import { AuthRoutes } from "./auth.router.ts";
 import { isAuthMiddleware } from "../middlewares/auth.ts";
+import { BrandRoutes } from "./brand.routes.ts";
 
 export class AppRoutes {
     static get router(): Router {
